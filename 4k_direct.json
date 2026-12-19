@@ -1,0 +1,22 @@
+{
+  "sites": [
+    {
+      "key": "juliang4k",
+      "name": "⭐巨量4K专区",
+      "type": 1,
+      "api": "https://api.juliang.live/api/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "taopian4k",
+      "name": "⭐淘片资源(含4K)",
+      "type": 1,
+      "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  ]
+}
